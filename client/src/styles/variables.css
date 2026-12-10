@@ -1,0 +1,46 @@
+:root {
+  --bg-primary: #080914;
+  --bg-secondary: #101225;
+  --bg-card: #171a31;
+  --bg-glass: rgba(23, 26, 49, 0.72);
+  --bg-glass-strong: rgba(16, 18, 37, 0.9);
+
+  --primary-purple: #8b5cf6;
+  --secondary-purple: #a78bfa;
+  --electric-blue: #3b82f6;
+  --cyan: #22d3ee;
+
+  --text-primary: #ffffff;
+  --text-secondary: #a5a8c3;
+  --text-muted: #767a98;
+
+  --border-color: rgba(255, 255, 255, 0.10);
+  --border-glow: rgba(139, 92, 246, 0.42);
+
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+
+  --gradient-primary: linear-gradient(135deg, #8b5cf6 0%, #3b82f6 55%, #22d3ee 100%);
+  --gradient-purple-blue: linear-gradient(135deg, #8b5cf6 0%, #3b82f6 100%);
+  --gradient-surface: linear-gradient(160deg, rgba(139, 92, 246, 0.12) 0%, rgba(59, 130, 246, 0.06) 100%);
+
+  --shadow-card: 0 20px 50px rgba(3, 4, 14, 0.55);
+  --shadow-glow: 0 0 32px rgba(139, 92, 246, 0.25);
+  --shadow-cyan: 0 0 28px rgba(34, 211, 238, 0.18);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+
+  --nav-height: 76px;
+  --container-max: 1240px;
+  --transition-fast: 180ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-base: 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
